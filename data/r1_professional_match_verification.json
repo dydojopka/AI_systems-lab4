@@ -1,0 +1,36 @@
+{
+  "generado": "2026-10-02T21:47:18",
+  "script": "229_paper4_professional_match_verification.py",
+  "comentario": "R1-5c",
+  "partidos_en_dataset": 90530,
+  "muestra": 90530,
+  "leidos": 90530,
+  "sin_json": 0,
+  "con_leagueid_mayor_0": 90530,
+  "pct_con_leagueid": 100.0,
+  "con_ambos_team_id": 86848,
+  "pct_con_ambos_team_id": 95.93283994256048,
+  "lobby_type": {
+    "1": 90530
+  },
+  "lobby_type_nota": "Constantes OpenDota (dotaconstants/lobby_type.json): 0 normal, 1 practice, 2 tournament, 7 ranked.",
+  "ligas_mas_frecuentes": {
+    "Destiny League": 12161,
+    "Dota 2 Space League": 9022,
+    "Ancients League": 8243,
+    "Ultras Dota Pro League  2024-25": 5440,
+    "Ultras Dota Pro League  2023-24": 4850,
+    "Ultras Dota Pro League  2023": 4366,
+    "Destiny league": 3307,
+    "Ultras Dota Pro League  2025-26": 1743,
+    "SIVVIT League": 1431,
+    "European Pro League  2024-2025 Season": 1086,
+    "European Pro League  2023-2024 Season": 961,
+    "Party To Play league": 724,
+    "YouTube SIVVIT - Big Russian Show": 713,
+    "EPL World Series: Southeast Asia 2024-2025 Season ": 681,
+    "European Pro League  2022-2023 Season": 619
+  },
+  "ligas_distintas_en_muestra": 506,
+  "ejemplos_sin_leagueid": []
+}
